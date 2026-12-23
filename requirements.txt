@@ -1,0 +1,2 @@
+# Standard library only for now; pytest is handy for the experiments.
+pytest>=8.0
